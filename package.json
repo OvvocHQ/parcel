@@ -64,7 +64,7 @@
     "punycode": "^2.3.1",
     "rimraf": "^5.0.10",
     "semver": "^7.7.1",
-    "sinon": "^7.5.0"
+    "sinon": "21.0.3"
   },
   "engines": {
     "node": ">= 16.0.0"
